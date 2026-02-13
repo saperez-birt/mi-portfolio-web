@@ -23,11 +23,15 @@ h1 {
     letter-spacing: 1px;
 }
 
-p {
+.info {
     font-size: 1.1rem;
     line-height: 1.6;
     background-color: #ececec;
     padding: 25px;
     border-radius: 12px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+p:nth-child(1) {
+    margin-bottom: 2rem;
 }
